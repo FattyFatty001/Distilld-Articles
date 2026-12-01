@@ -1,7 +1,375 @@
 {
-  "generated_at": "2026-11-17T07:25:38.012248+00:00",
-  "count": 21,
+  "generated_at": "2026-12-01T07:24:50.828954+00:00",
+  "count": 22,
   "articles": [
+    {
+      "article_id": 449,
+      "path": "2026/12/01/449_richmond-council_city-council.json",
+      "article_url": "https://pub-richmond.escribemeetings.com/Meeting.aspx?Id=56c32966-68e8-4395-ba6d-c6465dad01d2&lang=English",
+      "article_title": "City Council",
+      "source": "richmond_council",
+      "source_label": "Richmond Council",
+      "government_level": "Municipal",
+      "source_website_icon": "https://www.richmond.ca",
+      "meeting_type": null,
+      "article_published_at": "2026-12-01T07:00:00",
+      "created_at": "2026-12-01T07:24:39.277667",
+      "has_attachments": true,
+      "has_pdf": true,
+      "has_html": true,
+      "has_agenda": true,
+      "has_minutes": false,
+      "agenda_brief_count": 30,
+      "minutes_brief_count": 0,
+      "industries": "Construction & Development, Finance & Insurance, Food Service, Labour & Employment, Landlord & Property Mgmt, Natural Resources, Professional Services, Retail, Transportation & Logistics",
+      "locations": "Richmond",
+      "briefs": [
+        {
+          "id": 3439,
+          "title": "Council to consider citywide traffic safety plan for high-crash areas",
+          "source_label": "Richmond Council",
+          "key_dates": [
+            {
+              "label": "Richmond traffic safety plan staff presentation to Council",
+              "date": "2026-11-01"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3438,
+          "title": "Council to consider directing staff to add 23rd Street safety measures",
+          "source_label": "Richmond Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3437,
+          "title": "Council to consider accepting Brown resignation, set District 1 seat timeline",
+          "source_label": "Richmond Council",
+          "key_dates": [
+            {
+              "label": "District 1 candidate statement deadline to City Clerk",
+              "date": "2027-01-26"
+            },
+            {
+              "label": "Public meeting for District 1 candidates",
+              "date": "2027-02-01"
+            },
+            {
+              "label": "Brown resignation effective, District 1 seat vacant",
+              "date": "2027-01-12"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3436,
+          "title": "Council to consider temporary construction agreements for Rheem Creek projects",
+          "source_label": "Richmond Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3435,
+          "title": "Council to consider $280,000 boost to sidewalk vendor enforcement contract",
+          "source_label": "Richmond Council",
+          "key_dates": [
+            {
+              "label": "Richmond sidewalk vendor enforcement contract amendment decision",
+              "date": "2026-12-01"
+            },
+            {
+              "label": "4LEAF sidewalk vendor enforcement contract expires",
+              "date": "2027-10-31"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3434,
+          "title": "Council to vote on adding $210,000 to Richmond I-80 undercrossing project",
+          "source_label": "Richmond Council",
+          "key_dates": [
+            {
+              "label": "Richmond Council vote on I-80 undercrossing funding amendment",
+              "date": "2026-12-01"
+            },
+            {
+              "label": "Caltrans contract approval milestone for undercrossing project",
+              "date": "2026-12-28"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3433,
+          "title": "Council to consider accepting 2025 Rubberized Cape Seal paving project as complete",
+          "source_label": "Richmond Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3432,
+          "title": "Council to consider $3M increase to Hi-Tech emergency vehicle repair contract",
+          "source_label": "Richmond Council",
+          "key_dates": [
+            {
+              "label": "Hi-Tech emergency vehicle repair contract extension ends",
+              "date": "2029-06-30"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3431,
+          "title": "Council to vote on $676K contract for 7th Street trash capture project",
+          "source_label": "Richmond Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3430,
+          "title": "Council to vote on BART boulder MOU and $99,000 funding",
+          "source_label": "Richmond Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3429,
+          "title": "Council to vote on $20,118 trailer purchase for Parks Operations",
+          "source_label": "Richmond Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3428,
+          "title": "Council to consider approving $14,400 purchase of dual-purpose police canine",
+          "source_label": "Richmond Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3427,
+          "title": "Council to consider $257,500 sole-source K-9 training contract with Tactical K9",
+          "source_label": "Richmond Council",
+          "key_dates": [
+            {
+              "label": "Proposed K-9 training contract term start date",
+              "date": "2026-12-02"
+            },
+            {
+              "label": "Proposed K-9 training contract term end date",
+              "date": "2029-12-01"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3426,
+          "title": "Council to consider reappointing Ashton Desmangles to Richmond Youth Council",
+          "source_label": "Richmond Council",
+          "key_dates": [
+            {
+              "label": "Richmond Youth Council term for Ashton Desmangles ends",
+              "date": "2027-10-01"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3425,
+          "title": "Council to consider appointing Guadalupe Enllana to Richmond youth fund board",
+          "source_label": "Richmond Council",
+          "key_dates": [
+            {
+              "label": "Enllana youth fund board term ends",
+              "date": "2028-12-02"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3424,
+          "title": "Council to consider reappointing Jake Goldman Rogers to Recreation and Parks Commission",
+          "source_label": "Richmond Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3423,
+          "title": "Richmond Council to acknowledge vacant board and committee seats",
+          "source_label": "Richmond Council",
+          "key_dates": [
+            {
+              "label": "Richmond board and committee vacancies acknowledged",
+              "date": "2026-12-01"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3422,
+          "title": "Council to consider $2.1M workers' comp claims administration contract with AIMS",
+          "source_label": "Richmond Council",
+          "key_dates": [
+            {
+              "label": "AIMS workers' comp contract term begins",
+              "date": "2026-12-31"
+            },
+            {
+              "label": "AIMS workers' comp contract term ends",
+              "date": "2029-12-31"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3421,
+          "title": "Council to consider $80,000 sole-source TrueComp pension software contract",
+          "source_label": "Richmond Council",
+          "key_dates": [
+            {
+              "label": "TrueComp pension software contract term begins",
+              "date": "2026-07-01"
+            },
+            {
+              "label": "TrueComp pension software contract term ends",
+              "date": "2028-06-30"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3420,
+          "title": "Council to vote on on-call transcription contracts with Porter and Lewis",
+          "source_label": "Richmond Council",
+          "key_dates": [
+            {
+              "label": "On-call transcription contracts start date",
+              "date": "2026-12-01"
+            },
+            {
+              "label": "On-call transcription contracts initial term ends",
+              "date": "2029-06-30"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3419,
+          "title": "Council to consider $11,000 sole-source contract for Shields-Reid park murals closeout",
+          "source_label": "Richmond Council",
+          "key_dates": [
+            {
+              "label": "Shields-Reid mural closeout contract term ends",
+              "date": "2026-12-31"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3418,
+          "title": "Council to vote on $264,604 in library public art contracts",
+          "source_label": "Richmond Council",
+          "key_dates": [
+            {
+              "label": "Richmond library public art contracts start date",
+              "date": "2026-12-01"
+            },
+            {
+              "label": "Richmond library public art contracts end date",
+              "date": "2027-12-31"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3417,
+          "title": "Council to consider accepting offshore wind study and advancing three port alternatives",
+          "source_label": "Richmond Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3416,
+          "title": "Council to consider amended North Richmond waste mitigation fee spending plan",
+          "source_label": "Richmond Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3415,
+          "title": "Council to consider $180,000 increase to WestEd evaluation contract",
+          "source_label": "Richmond Council",
+          "key_dates": [
+            {
+              "label": "WestEd evaluation contract term ends (Richmond)",
+              "date": "2028-06-30"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3414,
+          "title": "Council to consider $333,640 contract for youth needs assessment",
+          "source_label": "Richmond Council",
+          "key_dates": [
+            {
+              "label": "Richmond youth needs assessment contract term ends",
+              "date": "2028-06-30"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3413,
+          "title": "Council to receive report on June 2026 China cultural trip",
+          "source_label": "Richmond Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3412,
+          "title": "Council to vote on adding excused absence rules for Commission on Aging",
+          "source_label": "Richmond Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3411,
+          "title": "Council to consider adding $400,000 to outside law firm's litigation contract",
+          "source_label": "Richmond Council",
+          "key_dates": [
+            {
+              "label": "Orbach Huff litigation contract term ends (Richmond)",
+              "date": "2028-06-30"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3410,
+          "title": "Council to vote on accepting $747,800 NPS grant for General Warehouse stabilization",
+          "source_label": "Richmond Council",
+          "key_dates": [
+            {
+              "label": "NPS grant period ends for General Warehouse project",
+              "date": "2030-09-30"
+            },
+            {
+              "label": "General Warehouse design, permitting, procurement phase",
+              "date": "2027-06-01"
+            },
+            {
+              "label": "General Warehouse construction inspection and closeout",
+              "date": "2029-03-01"
+            }
+          ],
+          "is_proposal": true
+        }
+      ]
+    },
     {
       "article_id": 435,
       "path": "2026/11/17/435_richmond-council_city-council.json",
@@ -16,7 +384,7 @@
       "created_at": "2026-11-17T07:25:26.636687",
       "has_attachments": true,
       "has_pdf": true,
-      "has_html": true,
+      "has_html": false,
       "has_agenda": true,
       "has_minutes": false,
       "agenda_brief_count": 35,
