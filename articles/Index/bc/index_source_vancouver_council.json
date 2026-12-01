@@ -1,7 +1,212 @@
 {
-  "generated_at": "2026-11-20T22:45:43.814199+00:00",
-  "count": 15,
+  "generated_at": "2026-12-01T00:10:06.311414+00:00",
+  "count": 16,
   "articles": [
+    {
+      "article_id": 448,
+      "path": "2026/12/01/448_vancouver-council_regular-council-december-01-2026.json",
+      "article_url": "https://council.vancouver.ca/20261201/regu20261201ag.htm",
+      "article_title": "Regular Council — December 01, 2026",
+      "source": "vancouver_council",
+      "source_label": "Vancouver Council",
+      "government_level": "Municipal",
+      "source_website_icon": "https://vancouver.ca",
+      "meeting_type": "regular-council",
+      "article_published_at": "2026-12-01T07:00:00",
+      "created_at": "2026-12-01T00:09:55.088416",
+      "has_attachments": true,
+      "has_pdf": true,
+      "has_html": true,
+      "has_agenda": true,
+      "has_minutes": false,
+      "agenda_brief_count": 22,
+      "minutes_brief_count": 0,
+      "industries": "Construction & Development, Food Service, Landlord & Property Mgmt, Professional Services, Retail, Tenant",
+      "locations": "British Columbia, Vancouver",
+      "briefs": [
+        {
+          "id": 3409,
+          "title": "Council to consider noise bylaw change for 1125 West 10th Avenue",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3408,
+          "title": "Proposed: Vancouver to vote on sign bylaw change for 1125 West 10th Avenue",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3407,
+          "title": "Council to consider noise bylaw change for West 3rd and Vine sites",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3406,
+          "title": "Council to consider sign bylaw amendment for West 3rd and Vine properties",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3405,
+          "title": "Council to consider noise bylaw amendment for 901 West Broadway",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3404,
+          "title": "Council to consider sign bylaw amendment for 901 West Broadway",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3403,
+          "title": "Council to consider noise bylaw change for West 13th and Willow sites",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3402,
+          "title": "Council to consider sign bylaw amendment for West 13th and Willow sites",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3401,
+          "title": "Council to consider noise bylaw change for 1470-1476 West Broadway",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3400,
+          "title": "Council to consider sign bylaw amendment for 1470-1476 West Broadway",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3399,
+          "title": "Council to consider housing agreement bylaw for Renfrew and East Broadway sites",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3398,
+          "title": "Council to consider housing agreement bylaw for Granville Street and West 39th site",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3397,
+          "title": "Council to consider amending housing agreement bylaw for 2010 Harrison Drive",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3396,
+          "title": "Council to consider repealing housing agreement bylaw for 1045 Burnaby Street",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3395,
+          "title": "Council to consider repealing housing agreement bylaw for 1088 Burnaby Street",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3394,
+          "title": "Council to consider housing agreement bylaw for 531–595 West 27th Avenue",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3393,
+          "title": "Council to consider rezoning 320-360 West 2nd Avenue to CD-1",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3392,
+          "title": "Council to consider rezoning 320-360 West 2nd Avenue to mixed-use high-rise",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3391,
+          "title": "Council to consider bylaw delaying start date of Bylaw No. 14578",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3390,
+          "title": "Council to consider apartment rule changes across various CD-1 zones",
+          "source_label": "Vancouver Council",
+          "key_dates": [
+            {
+              "label": "Vancouver Council meeting on CD-1 apartment by-law amendments",
+              "date": "2026-12-01"
+            },
+            {
+              "label": "Deadline to request to speak to Council on December 1 agenda",
+              "date": "2026-11-30"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3389,
+          "title": "Council to consider provincial housing targets progress report",
+          "source_label": "Vancouver Council",
+          "key_dates": [
+            {
+              "label": "Vancouver housing targets progress report council meeting",
+              "date": "2026-12-01"
+            },
+            {
+              "label": "Provincial housing targets progress report submission deadline",
+              "date": "2026-12-15"
+            },
+            {
+              "label": "Provincial housing target five-year completion deadline",
+              "date": "2028-09-30"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3388,
+          "title": "Council to consider Procedure By-law amendment on December 15",
+          "source_label": "Vancouver Council",
+          "key_dates": [
+            {
+              "label": "Vancouver Council considers Procedure By-law amendment",
+              "date": "2026-12-15"
+            }
+          ],
+          "is_proposal": true
+        }
+      ]
+    },
     {
       "article_id": 434,
       "path": "2026/11/17/434_vancouver-council_regular-council-november-17-2026.json",
@@ -16,7 +221,7 @@
       "created_at": "2026-11-20T22:45:32.802246",
       "has_attachments": true,
       "has_pdf": true,
-      "has_html": true,
+      "has_html": false,
       "has_agenda": true,
       "has_minutes": true,
       "agenda_brief_count": 27,
