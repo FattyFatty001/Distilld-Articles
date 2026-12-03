@@ -1,7 +1,309 @@
 {
-  "generated_at": "2026-12-03T20:57:18.455180+00:00",
-  "count": 62,
+  "generated_at": "2026-12-03T22:46:39.293133+00:00",
+  "count": 63,
   "articles": [
+    {
+      "article_id": 451,
+      "path": "2026/12/08/451_burnaby-council_city-council-meeting-december-08-2026.json",
+      "article_url": "https://pub-burnaby.escribemeetings.com/Meeting.aspx?Id=71a092a7-f65d-4b74-b73f-e8f037628cf4&lang=English",
+      "article_title": "City Council Meeting — December 08, 2026",
+      "source": "burnaby_council",
+      "source_label": "Burnaby Council",
+      "government_level": "Municipal",
+      "source_website_icon": "https://burnaby.ca",
+      "meeting_type": "regular-council",
+      "article_published_at": "2026-12-08T07:00:00",
+      "created_at": "2026-12-03T22:46:26.658501",
+      "has_attachments": false,
+      "has_pdf": false,
+      "has_html": true,
+      "has_agenda": true,
+      "has_minutes": false,
+      "agenda_brief_count": 22,
+      "minutes_brief_count": 0,
+      "industries": "Construction & Development, Food Service, Hotel & Accommodation, Labour & Employment, Landlord & Property Mgmt, Professional Services, Retail, Technology",
+      "locations": "British Columbia, Burnaby, Surrey",
+      "briefs": [
+        {
+          "id": 3470,
+          "title": "Burnaby Council to consider motion on Supreme Court Bill 21 ruling",
+          "source_label": "Burnaby Council",
+          "key_dates": [
+            {
+              "label": "Burnaby Council considers Bill 21 motion",
+              "date": "2026-12-08"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3469,
+          "title": "Burnaby Council to consider housing agreement bylaw for non-market rental project",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3468,
+          "title": "Council to consider final adoption of Burnaby fees and charges amendment bylaw",
+          "source_label": "Burnaby Council",
+          "key_dates": [
+            {
+              "label": "Burnaby fees and charges amendment bylaw takes effect",
+              "date": "2027-01-01"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3467,
+          "title": "Proposed: Burnaby to vote on waterworks utility rate fee changes",
+          "source_label": "Burnaby Council",
+          "key_dates": [
+            {
+              "label": "Burnaby waterworks utility rate bylaw council consideration",
+              "date": "2026-12-08"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3466,
+          "title": "Council to consider repealing Burnaby Sewer Parcel Tax Bylaw 1994",
+          "source_label": "Burnaby Council",
+          "key_dates": [
+            {
+              "label": "Burnaby council considers Sewer Parcel Tax Bylaw repeal",
+              "date": "2026-12-08"
+            },
+            {
+              "label": "Burnaby Sewer Parcel Tax Bylaw 1994 repeal takes effect",
+              "date": "2027-01-01"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3465,
+          "title": "Proposed: Burnaby to amend Sewer Charge Bylaw at December 8 council meeting",
+          "source_label": "Burnaby Council",
+          "key_dates": [
+            {
+              "label": "Burnaby sewer charge bylaw amendment council meeting",
+              "date": "2026-12-08"
+            },
+            {
+              "label": "Sewer charge bylaw amendment takes effect",
+              "date": "2027-01-01"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3464,
+          "title": "Council to receive Burnaby's 2026 Period 11 financial report",
+          "source_label": "Burnaby Council",
+          "key_dates": [
+            {
+              "label": "Burnaby Council receives 2026 Period 11 financial report",
+              "date": "2026-12-08"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3463,
+          "title": "Council to receive 2026 Metro Vancouver living wage rate update",
+          "source_label": "Burnaby Council",
+          "key_dates": [
+            {
+              "label": "Burnaby Council receives 2026 living wage rate update",
+              "date": "2026-12-08"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3462,
+          "title": "Council to consider forwarding second housing target progress report to BC",
+          "source_label": "Burnaby Council",
+          "key_dates": [
+            {
+              "label": "Burnaby housing target progress report goes to Council",
+              "date": "2026-12-08"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3461,
+          "title": "Council to receive October 2026 building permit activity report",
+          "source_label": "Burnaby Council",
+          "key_dates": [
+            {
+              "label": "Burnaby Council receives October 2026 building permit report",
+              "date": "2026-12-08"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3460,
+          "title": "Council to receive IT initiatives status update for July to December 2026",
+          "source_label": "Burnaby Council",
+          "key_dates": [
+            {
+              "label": "Burnaby electronic plan review rollout planned",
+              "date": "2027-01-01"
+            },
+            {
+              "label": "Burnaby SRM and Procure-to-Pay implementation begins Q1",
+              "date": "2027-01-01"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3459,
+          "title": "Council to consider renewing ductile iron pipe supply contract",
+          "source_label": "Burnaby Council",
+          "key_dates": [
+            {
+              "label": "Burnaby Council meeting on ductile iron pipe contract renewal",
+              "date": "2026-12-08"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3458,
+          "title": "Council to consider contract change for FIPPA and privacy impact assessments",
+          "source_label": "Burnaby Council",
+          "key_dates": [
+            {
+              "label": "Burnaby Council considers FIPPA privacy contract change",
+              "date": "2026-12-08"
+            },
+            {
+              "label": "FIPPA privacy contract term ends",
+              "date": "2027-03-31"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3457,
+          "title": "Council to consider revised rezoning reporting process in Burnaby",
+          "source_label": "Burnaby Council",
+          "key_dates": [
+            {
+              "label": "Burnaby Council considers revised rezoning reporting process",
+              "date": "2026-12-08"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3456,
+          "title": "Council to consider endorsing UBCM emergency preparedness funding application",
+          "source_label": "Burnaby Council",
+          "key_dates": [
+            {
+              "label": "Burnaby Council considers UBCM CEPF funding application endorsement",
+              "date": "2026-12-08"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3455,
+          "title": "Council to consider funding Year 8 of Building Benchmark BC program",
+          "source_label": "Burnaby Council",
+          "key_dates": [
+            {
+              "label": "Burnaby Council considers Building Benchmark BC Year 8 funding",
+              "date": "2026-12-08"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3454,
+          "title": "Council to consider sending comment letter on Surrey industrial land change",
+          "source_label": "Burnaby Council",
+          "key_dates": [
+            {
+              "label": "Metro Vancouver comment period on Bylaw No. 1471, 2026 closes",
+              "date": "2027-01-06"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3453,
+          "title": "Council to vote on Sport Hosting Grant for Pat Quinn Classic 2026",
+          "source_label": "Burnaby Council",
+          "key_dates": [
+            {
+              "label": "Burnaby Council vote on Pat Quinn Classic 2026 grant",
+              "date": "2026-12-08"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3452,
+          "title": "Council to vote on Festivals Burnaby Grant fall 2026 intake recommendations",
+          "source_label": "Burnaby Council",
+          "key_dates": [
+            {
+              "label": "Burnaby Festivals Grant fall 2026 intake council decision",
+              "date": "2026-12-08"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3451,
+          "title": "Council to vote on 2027 Burnaby waterworks rates and fee bylaw changes",
+          "source_label": "Burnaby Council",
+          "key_dates": [
+            {
+              "label": "Burnaby Council meeting on 2027 waterworks rates",
+              "date": "2026-12-08"
+            },
+            {
+              "label": "2027 flat-rate water bill discount payment deadline",
+              "date": "2027-03-15"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3450,
+          "title": "Council to vote on 2027 sewer rates and repeal of Sewer Parcel Tax Bylaw",
+          "source_label": "Burnaby Council",
+          "key_dates": [
+            {
+              "label": "Burnaby Council vote on 2027 sanitary sewer rates",
+              "date": "2026-12-08"
+            },
+            {
+              "label": "2027 sewer flat rates payment due date",
+              "date": "2027-03-15"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3449,
+          "title": "Council to consider asking Province to change SSMUH and parking rules near transit",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": true
+        }
+      ]
+    },
     {
       "article_id": 450,
       "path": "2026/12/08/450_burnaby-council_council-correspondence-and-public-notice-submissio.json",
@@ -16,7 +318,7 @@
       "created_at": "2026-12-03T20:57:07.222728",
       "has_attachments": false,
       "has_pdf": false,
-      "has_html": true,
+      "has_html": false,
       "has_agenda": true,
       "has_minutes": false,
       "agenda_brief_count": 9,
