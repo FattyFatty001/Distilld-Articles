@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T00:10:06.311414+00:00",
+  "generated_at": "2026-12-07T20:06:35.940889+00:00",
   "count": 16,
   "articles": [
     {
@@ -13,16 +13,16 @@
       "source_website_icon": "https://vancouver.ca",
       "meeting_type": "regular-council",
       "article_published_at": "2026-12-01T07:00:00",
-      "created_at": "2026-12-01T00:09:55.088416",
+      "created_at": "2026-12-07T20:06:24.975284",
       "has_attachments": true,
       "has_pdf": true,
       "has_html": true,
       "has_agenda": true,
-      "has_minutes": false,
+      "has_minutes": true,
       "agenda_brief_count": 22,
-      "minutes_brief_count": 0,
-      "industries": "Construction & Development, Food Service, Landlord & Property Mgmt, Professional Services, Retail, Tenant",
-      "locations": "British Columbia, Vancouver",
+      "minutes_brief_count": 29,
+      "industries": "Construction & Development, Food Service, Labour & Employment, Landlord & Property Mgmt, Professional Services, Retail, Tenant",
+      "locations": "British Columbia, Burnaby, New Westminster, Vancouver",
       "briefs": [
         {
           "id": 3409,
@@ -204,6 +204,277 @@
             }
           ],
           "is_proposal": true
+        },
+        {
+          "id": 3499,
+          "title": "[NOT REACHED] Council did not decide on noise bylaw change for 1125 West 10th Avenue",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3498,
+          "title": "[NOT REACHED] Vancouver sign bylaw change for 1125 West 10th Avenue left undecided",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3497,
+          "title": "[NOT REACHED] Council did not decide on noise bylaw change for West 3rd and Vine sites",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3496,
+          "title": "[NOT REACHED] Council did not decide on sign bylaw change for West 3rd and Vine properties",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3495,
+          "title": "[NOT REACHED] Vancouver council did not decide on noise bylaw change for 901 West Broadway",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3494,
+          "title": "[NOT REACHED] Council did not decide on sign bylaw amendment for 901 West Broadway",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3493,
+          "title": "[NOT REACHED] Council did not decide on noise bylaw change for West 13th and Willow sites",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3492,
+          "title": "[NOT REACHED] Council did not decide on sign bylaw amendment for West 13th and Willow sites",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3491,
+          "title": "[NOT REACHED] Council did not decide on noise bylaw change for 1470-1476 West Broadway",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3490,
+          "title": "[NOT REACHED] Council did not decide on sign bylaw change for 1470-1476 West Broadway",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3489,
+          "title": "[NOT REACHED] Council did not decide on housing agreement bylaw for Renfrew and East Broadway sites",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3488,
+          "title": "[NOT REACHED] Council did not decide on housing agreement bylaw for Granville Street site",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3487,
+          "title": "[NOT REACHED] Council did not decide on amending the housing agreement bylaw for 2010 Harrison Drive",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3486,
+          "title": "[NOT REACHED] Council did not decide on repealing the housing agreement bylaw for 1045 Burnaby Street",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3485,
+          "title": "[NOT REACHED] Council did not decide on repealing the housing agreement bylaw for 1088 Burnaby Street",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3484,
+          "title": "[NOT REACHED] Council did not decide on housing agreement bylaw for West 27th Avenue",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3483,
+          "title": "[NOT REACHED] Council did not decide on rezoning 320-360 West 2nd Avenue to CD-1",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3482,
+          "title": "[NOT REACHED] Vancouver council did not decide rezoning of 320-360 West 2nd Avenue",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3481,
+          "title": "[NOT REACHED] Council did not decide on bylaw to delay start date of Bylaw No. 14578",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3480,
+          "title": "[NOT REACHED] Council did not decide on apartment rule changes across various CD-1 zones",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3479,
+          "title": "[INFO ONLY] Council to receive provincial housing targets progress report",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3478,
+          "title": "[INFO ONLY] Vancouver council to consider Procedure By-law amendment on December 15",
+          "source_label": "Vancouver Council",
+          "key_dates": [
+            {
+              "label": "Vancouver Procedure By-law amendment consideration meeting",
+              "date": "2026-12-15"
+            }
+          ],
+          "is_proposal": false
+        },
+        {
+          "id": 3477,
+          "title": "Council approved leaves of absence for Mayor Fry and three councillors",
+          "source_label": "Vancouver Council",
+          "key_dates": [
+            {
+              "label": "Vancouver Council meeting without Mayor Fry (7–8:30 pm)",
+              "date": "2026-12-10"
+            },
+            {
+              "label": "Vancouver Council meeting without Councillor Klassen (from 6 pm)",
+              "date": "2026-12-10"
+            },
+            {
+              "label": "Vancouver Council meeting without Councillor Orr (from 3 pm)",
+              "date": "2026-12-11"
+            }
+          ],
+          "is_proposal": false
+        },
+        {
+          "id": 3476,
+          "title": "Vancouver Council passed 19 bylaws covering rezoning, housing deals, signs and noise",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3475,
+          "title": "Council adopted CD-1 revisions to align apartment projects with new zoning rules",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3474,
+          "title": "Council received housing targets progress report, directs staff to submit it to Province",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3473,
+          "title": "Council approved councillor appointments to Vancouver boards and committees through October 2027",
+          "source_label": "Vancouver Council",
+          "key_dates": [
+            {
+              "label": "Vancouver councillor board appointments term ends",
+              "date": "2027-10-31"
+            }
+          ],
+          "is_proposal": false
+        },
+        {
+          "id": 3472,
+          "title": "Vancouver Council adopted its 2027 meeting and business licence hearing schedule",
+          "source_label": "Vancouver Council",
+          "key_dates": [
+            {
+              "label": "Vancouver business licence hearings begin (Jan 26-27)",
+              "date": "2027-01-26"
+            },
+            {
+              "label": "Vancouver business licence hearings (Feb 9-10)",
+              "date": "2027-02-09"
+            },
+            {
+              "label": "Vancouver business licence hearings (Mar 30-31)",
+              "date": "2027-03-30"
+            },
+            {
+              "label": "Vancouver business licence hearings (Apr 27-28)",
+              "date": "2027-04-27"
+            },
+            {
+              "label": "Vancouver business licence hearings (May 18-19)",
+              "date": "2027-05-18"
+            },
+            {
+              "label": "Vancouver business licence hearings (Jun 8-9)",
+              "date": "2027-06-08"
+            },
+            {
+              "label": "Vancouver business licence hearings (Jul 6-7)",
+              "date": "2027-07-06"
+            },
+            {
+              "label": "Vancouver business licence hearings (Sep 28-29)",
+              "date": "2027-09-28"
+            },
+            {
+              "label": "Vancouver business licence hearings (Oct 26-27)",
+              "date": "2027-10-26"
+            },
+            {
+              "label": "Vancouver business licence hearings (Nov 23-24)",
+              "date": "2027-11-23"
+            },
+            {
+              "label": "Vancouver business licence hearings (Dec 14-15)",
+              "date": "2027-12-14"
+            }
+          ],
+          "is_proposal": false
+        },
+        {
+          "id": 3471,
+          "title": "Vancouver Council voted to hold closed meetings on labour, land, litigation and negotiations",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": false
         }
       ]
     },
