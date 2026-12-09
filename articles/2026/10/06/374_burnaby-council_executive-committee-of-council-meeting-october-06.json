@@ -12,9 +12,9 @@
   "has_pdf": true,
   "has_html": true,
   "has_agenda": true,
-  "has_minutes": false,
+  "has_minutes": true,
   "agenda_brief_count": 5,
-  "minutes_brief_count": 0,
+  "minutes_brief_count": 5,
   "pdf_urls": "[{\"url\": \"https://pub-burnaby.escribemeetings.com//FileStream.ashx?DocumentId=91877\", \"title\": \"Agenda (PDF)\"}]",
   "body": "Executive Committee of Council - October 06, 2026\nAgenda\nAgenda\nOpen Video in new Window\nVideo\nEXECUTIVE COMMITTEE OF COUNCIL\nA G E N D A\nTuesday,\nOctober 06, 2026\nat\n5\n:00\nP\n.\nm\n.\n-\n8\n:00\nP\n.\nm\n.\nCouncil Chamber, City Hall\n4949 Canada Way, Burnaby, BC\n1.\nCALL TO ORDER\n2.\nTERRITORIAL ACKNOWLEDGEMENT\n3.\nADOPTION OF AGENDA\n3.1\nExecutive Committee of Council Agenda for October 6, 2026\n4.\nADOPTION OF MINUTES\n4.1\nMinutes of the Executive Committee of Council meeting held on July 7, 2026\n1.\n2026.07.07 ECC Minutes DRAFT.pdf\n5.\nDELEGATIONS AND INVITED PRESENTATIONS\n6.\nADMINISTRATIVE REPORTS\n6.1\nUPDATED PUBLIC SAFETY COMMITTEE TERMS OF REFERENCE\n1.\nUpdated PSC TOR - 2026-10-06.pdf\n2.\nAttachment 1 - Updated TOR for Public Safety Committee.pdf\nPurpose: T\no seek approval for the amended Terms of Reference (TOR) for the Public Safety Committee.\n6.2\nBURNABY NEIGHBOURHOOD HOUSE SOCIETY CONTRIBUTION AGREEMENT\n1.\nBurnaby Neighbourhood House Society Contribution Agreement ECC 2026.pdf\nPurpose:\nTo seek approval for a new contribution agreement with the Burnaby Neighbourhood House Society.\n6.3\nFALL 2026 COMMUNITY GRANT APPLICATIONS\n1.\nFall 2026 Community Grant Applications.pdf\n2.\nAppendix A - Recreational Sport Grants_.docx.pdf\n3.\nAppendix B - Operating Grants Fall 2026.pdf\n4.\nAppendix C - Initiative Grants 2026 Fall.pdf\n5.\nAppendix D - Subsidized Use Grants 2026.docx.pdf\n6.\nAppendix E - In-Kind Grants.docx.pdf\nPurpose: To provide information on recommended grant recipients for Fall 2026 intake.\n7.\nINFORMATION REPORTS\nNone.\n8.\nCORRESPONDENCE\n8.1\nRobyn Hughes - 2026 Pat Quinn Classic Sport Hosting Grant\n1.\nRobyn Hughes - 2026 Pat Quinn Classic Sport Hosting Grant.pdf\n(Referred from September 22, 2026 CCP)\n9.\nOTHER BUSINESS\n10.\nCLOSED\nPublic excluded according to Sections 90 and 92 of the\nCommunity Charter\nfor the Committee to consider matters concerning:\n90(1)(b) personal information about an identifiable individual who is being considered for a municipal award or honour, or who has offered to provide a gift to the municipality on condition of anonymity; and\n90(1)(e) the acquisition, disposition or expropriation of land or improvements, if the council considers that disclosure could reasonably be expected to harm the interests of the municipality.\n11.\nADJOURNMENT\nNo Item Selected\nThis item has no attachments.\n1.\nRobyn Hughes - 2026 Pat Quinn Classic Sport Hosting Grant.pdf\n1.\nUpdated PSC TOR - 2026-10-06.pdf\n2.\nAttachment 1 - Updated TOR for Public Safety Committee.pdf\n1.\n2026.07.07 ECC Minutes DRAFT.pdf\n1.\nFall 2026 Community Grant Applications.pdf\n2.\nAppendix A - Recreational Sport Grants_.docx.pdf\n3.\nAppendix B - Operating Grants Fall 2026.pdf\n4.\nAppendix C - Initiative Grants 2026 Fall.pdf\n5.\nAppendix D - Subsidized Use Grants 2026.docx.pdf\n6.\nAppendix E - In-Kind Grants.docx.pdf\n1.\nBurnaby Neighbourhood House Society Contribution Agreement ECC 2026.pdf\nTitle\n×\nclose\nThis is an embedded content area. To exit and return to the dialog, use your screen reader command to move to the parent document or exit the frame.\nPowered by eSCRIBE Software Ltd.\nDetails\n×\nclose\nTitle\nDescription\nCategory\nNumber\nStage\nDepartment\nAttachments\nHistory\nMeeting Type\nMeeting Date\nStage\nStatus\nNumber\nVote\nVote Result\n×\nclose\n1\n(\n0\n)",
   "agenda_briefs": [
@@ -186,7 +186,175 @@
       "created_at": "2026-10-02T19:01:59.144844"
     }
   ],
-  "minutes_briefs": [],
+  "minutes_briefs": [
+    {
+      "id": 3501,
+      "title": "Burnaby Council approved updated Public Safety Committee terms of reference",
+      "summary": "Burnaby Council voted unanimously to approve the amended Terms of Reference for the city's Public Safety Committee. The terms of reference are the written rules that set out what the committee does, who sits on it, and how it reports. The updated version was laid out in Attachment 1 to a report dated October 6, 2026. The change is internal to how the city runs the committee and does not create new rules for businesses.",
+      "action_required": null,
+      "key_dates": [],
+      "industries": "Professional Services",
+      "locations": "Burnaby",
+      "government_level": "Municipal",
+      "is_proposal": false,
+      "item_number": "6.1",
+      "source_body": "6.1\nUPDATED PUBLIC SAFETY COMMITTEE TERMS OF REFERENCE\nThe General Manager Community Safety submitted a report seeking approval for\nthe amended Terms of Reference (TOR) for the Public Safety Committee.\nMOVED AND SECONDED\nTHAT the updated Terms of Reference for Public Safety Committee, as outlined\nin Attachment 1 to the report titled “Updated Public Safety Committee Terms of\nReference” dated October 6, 2026, be approved.\nCARRIED UNANIMOUSLY",
+      "attachments": [],
+      "article_url": "https://pub-burnaby.escribemeetings.com/Meeting.aspx?Id=daa98edf-fb2e-4903-b469-bd4e84d11118&lang=English",
+      "article_title": "Executive Committee of Council Meeting Minutes — October 06, 2026",
+      "article_published_at": "2026-10-06T07:00:00",
+      "source": "burnaby_council",
+      "source_label": "Burnaby Council",
+      "created_at": "2026-12-09T16:56:57.395388"
+    },
+    {
+      "id": 3502,
+      "title": "Council authorized a new 3-year funding agreement with Burnaby Neighbourhood House Society",
+      "summary": "Council authorized staff to finalize and sign a new contribution agreement with the Burnaby Neighbourhood House Society. The agreement covers a three-year period from January 1, 2027 to December 31, 2029, as set out in a report dated October 6, 2026. The motion carried unanimously. A contribution agreement is a contract where the City provides funding to a community organization.",
+      "action_required": null,
+      "key_dates": [
+        {
+          "label": "Burnaby Neighbourhood House Society contribution agreement starts",
+          "date": "2027-01-01"
+        },
+        {
+          "label": "Burnaby Neighbourhood House Society contribution agreement ends",
+          "date": "2029-12-31"
+        }
+      ],
+      "industries": "Professional Services",
+      "locations": "Burnaby",
+      "government_level": "Municipal",
+      "is_proposal": false,
+      "item_number": "6.2",
+      "source_body": "BURNABY NEIGHBOURHOUSE SOCIETY CONTRIBUTION\nAGREEMENT\nThe General Manager Corporate Services submitted a report seeking approval\nfor a new contribution agreement with the Burnaby Neighbourhood House\nSociety. \n\nExecutive Committee of Council Meeting\nMinutes October 6, 2026\nMOVED AND SECONDED\nTHAT staff be authorized to finalize and execute a new contribution agreement\nwith the Burnaby Neighbourhood House Society for a 3-year period from January\n1, 2027 to December 31, 2029, as outlined in the report titled “Burnaby\nNeighbourhood House Society Contribution Agreement” dated October 6, 2026.\nCARRIED UNANIMOUSLY",
+      "attachments": [],
+      "article_url": "https://pub-burnaby.escribemeetings.com/Meeting.aspx?Id=daa98edf-fb2e-4903-b469-bd4e84d11118&lang=English",
+      "article_title": "Executive Committee of Council Meeting Minutes — October 06, 2026",
+      "article_published_at": "2026-10-06T07:00:00",
+      "source": "burnaby_council",
+      "source_label": "Burnaby Council",
+      "created_at": "2026-12-09T16:56:57.396865"
+    },
+    {
+      "id": 3503,
+      "title": "Burnaby Council Approved Fall 2026 Community Grants for 24 Groups",
+      "summary": "Council approved Fall 2026 community grants across several categories, including sports, operating, initiative, facility-use and in-kind grants. Recipients include the Burnaby Canoe and Kayak Club, Volunteer Burnaby, the Salvation Army and the Royal Canadian Legion. Council also awarded $5,052 in senior lunch/dinner grants and set a $12-per-attendee grant for four City seniors societies, paid from the Gaming Reserve. Separately, Council asked the Warm Hands Society to present to the Executive Committee at a future meeting.",
+      "action_required": "If your organization received a Fall 2026 grant, confirm your grant agreement and spending conditions with the City before you start the funded program.",
+      "key_dates": [
+        {
+          "label": "Burnaby Lake Run funded by grant takes place",
+          "date": "2026-08-23"
+        },
+        {
+          "label": "Canoe Kayak Canada Spring National Championships begin",
+          "date": "2026-08-25"
+        },
+        {
+          "label": "Brave Lunch Program grant period begins",
+          "date": "2026-09-18"
+        },
+        {
+          "label": "Police Judo Development Program grant period begins",
+          "date": "2026-09-01"
+        },
+        {
+          "label": "Remembrance Day ceremonies funded by facility grants",
+          "date": "2026-11-11"
+        },
+        {
+          "label": "Dementia Co-Creation Academy grant period begins",
+          "date": "2026-11-01"
+        },
+        {
+          "label": "Nobody's Perfect Parenting Program grant period begins",
+          "date": "2027-02-01"
+        },
+        {
+          "label": "Senior Community Inclusion Initiative grant period begins",
+          "date": "2027-03-01"
+        },
+        {
+          "label": "Table: The Gala 2027 funded event takes place",
+          "date": "2027-03-06"
+        },
+        {
+          "label": "Burnaby Potter's Guild 50th Anniversary Celebration",
+          "date": "2027-05-01"
+        },
+        {
+          "label": "2027 Hike for Hospice funded event takes place",
+          "date": "2027-05-02"
+        },
+        {
+          "label": "Little Tikes Program grant period begins",
+          "date": "2027-04-01"
+        }
+      ],
+      "industries": "Professional Services",
+      "locations": "Burnaby",
+      "government_level": "Municipal",
+      "is_proposal": false,
+      "item_number": "6.3",
+      "source_body": "FALL 2026 COMMUNITY GRANT APPLICATIONS\nThe General Manager Corporate Services submitted a report providing\ninformation on recommended grant recipients for Fall 2026 intake.\nMOVED AND SECONDED\n1.\nTHAT the following two (2) Recreation Sports (RS) grants be approved:\n«\n26-04-RS\n- $1,200\n- Burnaby Canoe and Kayak Club for the 2026 Canoe\nKayak Canada Spring National Championships in Ottawa, Ontario from\nAugust 25\n- 29, 2026; and\n26-05-RS\n- $1,750\n- Burnaby Minor Lacrosse Club for the U13A Female\nProvincial Lacrosse Championships in Salmon Arm, BC from July 2\n- 5,\n2026.\nCARRIED UNANIMOUSLY\nMOVED AND SECONDED\n2.\nTHAT the following three (3) Operating (O) grants be approved:\neo\n26-04-0\n- $5,000\n— Burnaby Fellowship Centre Society to offset\n2026/2027 operating costs;\n26-05-O\n- $2,500\n— Volunteer Grandparents Society to offset\n2026/2027 operating costs; and\n26-06-O\n- $10,000\n— Volunteer Burnaby to offset 2026/2027 operating\ncosts.\nCARRIED UNANIMOUSLY\nMOVED AND SECONDED\n3.\nTHAT the following eight (8) Initiative (1) grants be approved:\n3 \n\nExecutive Committee of Council Meeting\nMinutes October 6, 2026\n26-16-|\n- $5,000\n- Centre Canada Newcomer Services Society for their\nTable: The Gala 2027 event on March 6, 2027 at Burnaby Lake\nRowing Pavilion,\n26-17-|\n- $5,000\n- LaPower Running Society for their Burnaby Lake\nRun on August 23, 2026;\n26-18-|\n- $5,000\n- L'Arche Foundation of Greater Vancouver for their\nSharing Life, Sharing Gifts:\nA Senior Community Inclusion Initiative\nfrom March 1\n— August 31, 2027;\n26-19-|\n-\n$ 2,650\n— Lower Mainland Purpose Society for Youth and\nFamilies for their Nobody’s Perfect Parenting Program from February 1\n- June 23, 2027;\n26-20-|\n- $4,387.50\n- Metro Minor Ball Hockey Association for their free\nLittle Tikes Program from April\n— June 2027;\n26-21-I\n- $5,000\n- OddSquad Production Society for their Police Judo\nDevelopment Program from September 1, 2026\n— July 31, 2027;\n26-22-|\n- $3,500\n- Salvation Army Cariboo Hill Temple for their Brave\nLunch Program from September 18, 2026\n— June 11, 2027; and\n26-23-I\n- $5,000\n- TrueNetwork Community Solutions Society for their\nDementia Co-Creation Academy from November 2026\n- November\n2027\nCARRIED UNANIMOUSLY\nMOVED AND SECONDED\n4.\nTHAT the following three (3) Subsidized Use (SU) of City Facilities grants be\napproved:\n0\n26-07-SU\n- $2,770\n- Prostate Cancer Support Group for their 2027\nmeetings at Christine Sinclair Community Centre;\n26-08-SU\n- $5,293\n- Royal Canadian Legion Branch 83 for\nRemembrance Day Ceremony at Bonsor Park on November 11, 2026;\nand\n26-09-SU\n- $8,300\n- Royal Canadian Legion Branch 148 for\nRemembrance Day Ceremony at Confederation Park on November 11,\n2026.\nCARRIED UNANIMOUSLY \n\nExecutive Committee of Council Meeting\nMinutes October 6, 2026\nMOVED AND SECONDED\n5.\nTHAT the following two (2) In-Kind Initiative (IK) grants be approved:\no\n26-01-IK\n— up to $5,000\n— Burnaby Hospital Foundation for their For\nthe Love of Burnaby Banner Installation; and\n26-02-IK\n— up to $5,000\n— United Way for their 2026 United Way\nCampaign Banner Installation.\nCARRIED UNANIMOUSLY\nMOVED AND SECONDED\n6.\nTHAT the following three (3) Initiative (1) grants be approved for disbursement\nin 2027 from the 2027 Community Grant budget:\no\n27-01-l\n— $9,815.48\n— Burnaby Hospice Society for the 2027 Hike for\nHospice scheduled to take place on May 2, 2027;\n27-02-|\n- $3,500\n- Burnaby Potter’s Guild for their 50\" Anniversary\nCelebration scheduled to take place on May 1, 2027 at Deer Lake\nGallery and Shadbolt Centre for the Arts; and\no\n27-03-1\n- $9,202.50\n— Stream of Dreams Mural Society for their\nIndigenous Day Camps scheduled to take place from March 2027\n—\nDecember 2027.\nCARRIED UNANIMOUSLY\nMOVED AND SECONDED\n7.\nTHAT Warm Hands Society be requested to delegate to the Executive\nCommittee of Council at a future date to provide further understanding of the\nnon-profit society and programs offered.\nCARRIED UNANIMOUSLY\nArising from discussion, the following motion was introduced:\nMOVED AND SECONDED\n8.\nTHAT the following senior lunch/dinner grants totaling $5,052, be awarded:\ne\nNew Vista Care Home\n- $3,600 (300 Seniors attending)\ne\nCardston Court Co-Op\n- $900 (75 Seniors attending) \n\nExecutive Committee of Council Meeting\nMinutes October 6, 2026\ne\nFairHaven Apartments\n- $552 (46 Seniors attending)\nCARRIED UNANIMOUSLY\nArising from further discussion the Committee introduced the following motion:\nMOVED AND SECONDED\nTHATa grant of $12 per senior attendee be awarded to the four (4) City of\nBurnaby Seniors Societies (Bonsor 55+ Society, Cameron Seniors Society,\nConfederation 55+ Society, and Edmonds Seniors Society) applying for\na 2026\nlunch/dinner grant, to be funded from the Gaming Reserve.\nCARRIED UNANIMOUSLY",
+      "attachments": [],
+      "article_url": "https://pub-burnaby.escribemeetings.com/Meeting.aspx?Id=daa98edf-fb2e-4903-b469-bd4e84d11118&lang=English",
+      "article_title": "Executive Committee of Council Meeting Minutes — October 06, 2026",
+      "article_published_at": "2026-10-06T07:00:00",
+      "source": "burnaby_council",
+      "source_label": "Burnaby Council",
+      "created_at": "2026-12-09T16:56:57.397924"
+    },
+    {
+      "id": 3504,
+      "title": "Council voted to accept late Sport Hosting Grant application for 2026 Pat Quinn Classic",
+      "summary": "Council voted unanimously to have staff accept Sport Burnaby's late application for a Sport Hosting Grant for the 2026 Pat Quinn Classic Tournament. The tournament runs December 27 to 31, 2026. The application had missed the deadline, and the request came through the September 22, 2026 Council Correspondence package. Staff will now process the application.",
+      "action_required": "If you are organizing or sponsoring the 2026 Pat Quinn Classic, confirm your grant paperwork with City of Burnaby staff before the December 27 tournament start.",
+      "key_dates": [
+        {
+          "label": "2026 Pat Quinn Classic Tournament begins in Burnaby",
+          "date": "2026-12-27"
+        },
+        {
+          "label": "2026 Pat Quinn Classic Tournament ends in Burnaby",
+          "date": "2026-12-31"
+        }
+      ],
+      "industries": "Hotel & Accommodation, Food Service, Retail",
+      "locations": "Burnaby",
+      "government_level": "Municipal",
+      "is_proposal": false,
+      "item_number": "8.1",
+      "source_body": "8.1\nRobyn Hughes\n- 2026 Pat Quinn Ciassic Sport Hosting Grant\nCorrespondence from Robyn Hughes, Sport Burnaby, was referred to the\nCommittee from the September 22, 2026, Council Correspondence and Public\nNotice Submission Package. The correspondence is requesting that Sport\nBurnaby’s application for\na Sport Hosting Grant, which was submitted after the\ndeadline, be accepted.\nArising from discussion the following motion was introduced:\nMOVED AND SECONDED\nTHAT staff accept the late application for\na Sport Hosting Grant for the 2026 Pat\nQuinn Classic Tournament, scheduled from December 27\n— 31, 2026, and\nproceed accordingly.\nCARRIED UNANIMOUSLY",
+      "attachments": [],
+      "article_url": "https://pub-burnaby.escribemeetings.com/Meeting.aspx?Id=daa98edf-fb2e-4903-b469-bd4e84d11118&lang=English",
+      "article_title": "Executive Committee of Council Meeting Minutes — October 06, 2026",
+      "article_published_at": "2026-10-06T07:00:00",
+      "source": "burnaby_council",
+      "source_label": "Burnaby Council",
+      "created_at": "2026-12-09T16:56:57.402372"
+    },
+    {
+      "id": 3506,
+      "title": "[INFO ONLY] Burnaby Council to Meet Privately on Land and Award Matters",
+      "summary": "This agenda item was a procedural note that Burnaby council would go into a closed (private) meeting. The public was excluded under Sections 90 and 92 of the Community Charter so council could discuss two confidential matters: personal information about someone being considered for a municipal award or honour, and the buying, selling, or expropriation of land where public disclosure could harm the city's interests. Because this was a notice of a private session rather than a motion, bylaw, or report, there was no public vote and no decision was made in open session.",
+      "action_required": null,
+      "key_dates": [],
+      "industries": "Construction & Development, Landlord & Property Mgmt",
+      "locations": "Burnaby, British Columbia",
+      "government_level": "Municipal",
+      "is_proposal": false,
+      "item_number": "10",
+      "source_body": "10.\nCLOSED\nPublic excluded according to Sections 90 and 92 of the\nCommunity Charter\nfor the Committee to consider matters concerning:\n90(1)(b) personal information about an identifiable individual who is being considered for a municipal award or honour, or who has offered to provide a gift to the municipality on condition of anonymity; and\n90(1)(e) the acquisition, disposition or expropriation of land or improvements, if the council considers that disclosure could reasonably be expected to harm the interests of the municipality.",
+      "attachments": [],
+      "article_url": "https://pub-burnaby.escribemeetings.com/Meeting.aspx?Id=daa98edf-fb2e-4903-b469-bd4e84d11118&lang=English",
+      "article_title": "Executive Committee of Council Meeting Agenda — October 06, 2026",
+      "article_published_at": "2026-10-06T07:00:00",
+      "source": "burnaby_council",
+      "source_label": "Burnaby Council",
+      "created_at": "2026-12-09T16:57:01.571120"
+    }
+  ],
   "_skipped": [
     {
       "item_number": "1",
