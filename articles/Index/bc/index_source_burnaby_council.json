@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T16:57:17.569197+00:00",
+  "generated_at": "2026-12-09T17:51:49.889228+00:00",
   "count": 63,
   "articles": [
     {
@@ -392,163 +392,6 @@
       ]
     },
     {
-      "article_id": 438,
-      "path": "2026/11/24/438_burnaby-council_council-correspondence-and-public-notice-submissio.json",
-      "article_url": "https://pub-burnaby.escribemeetings.com/Meeting.aspx?Id=6cf77a30-c1d6-4a91-9269-7e99c9cfb1de&lang=English",
-      "article_title": "Council Correspondence and Public Notice Submissions — November 24, 2026",
-      "source": "burnaby_council",
-      "source_label": "Burnaby Council",
-      "government_level": "Municipal",
-      "source_website_icon": "https://burnaby.ca",
-      "meeting_type": "correspondence",
-      "article_published_at": "2026-11-24T07:00:00",
-      "created_at": "2026-11-19T19:36:50.253038",
-      "has_attachments": false,
-      "has_pdf": false,
-      "has_html": false,
-      "has_agenda": true,
-      "has_minutes": false,
-      "agenda_brief_count": 19,
-      "minutes_brief_count": 0,
-      "industries": "Agriculture, Construction & Development, Food Service, Landlord & Property Mgmt, Professional Services, Retail, Transportation & Logistics",
-      "locations": "British Columbia, Burnaby",
-      "briefs": [
-        {
-          "id": 3304,
-          "title": "Council to consider residential parking restrictions on Pandora Street",
-          "source_label": "Burnaby Council",
-          "key_dates": [],
-          "is_proposal": true
-        },
-        {
-          "id": 3303,
-          "title": "Council to consider annual Diwali fireworks exemption request in Burnaby",
-          "source_label": "Burnaby Council",
-          "key_dates": [],
-          "is_proposal": true
-        },
-        {
-          "id": 3302,
-          "title": "Council to consider resident letters on Bill 44 and SSMUH housing rules",
-          "source_label": "Burnaby Council",
-          "key_dates": [],
-          "is_proposal": true
-        },
-        {
-          "id": 3301,
-          "title": "Council to consider correspondence on Hart House and increased housing density",
-          "source_label": "Burnaby Council",
-          "key_dates": [],
-          "is_proposal": true
-        },
-        {
-          "id": 3300,
-          "title": "Council to consider signal changes at Kensington Avenue and Joe Sakic Way",
-          "source_label": "Burnaby Council",
-          "key_dates": [],
-          "is_proposal": true
-        },
-        {
-          "id": 3299,
-          "title": "Council to consider Hastings Street signal timing and spillover traffic concerns",
-          "source_label": "Burnaby Council",
-          "key_dates": [],
-          "is_proposal": true
-        },
-        {
-          "id": 3298,
-          "title": "Council to consider Pouce Coupe request to reinstate Rural Homeowners Benefit",
-          "source_label": "Burnaby Council",
-          "key_dates": [],
-          "is_proposal": true
-        },
-        {
-          "id": 3297,
-          "title": "Council to consider referring North Burnaby driving and cycling safety concerns to Transportation Committee",
-          "source_label": "Burnaby Council",
-          "key_dates": [],
-          "is_proposal": true
-        },
-        {
-          "id": 3296,
-          "title": "Council to consider referring Production Station parking issue to Transportation Committee",
-          "source_label": "Burnaby Council",
-          "key_dates": [],
-          "is_proposal": true
-        },
-        {
-          "id": 3295,
-          "title": "Council to consider referring bug population decline to Environment Committee",
-          "source_label": "Burnaby Council",
-          "key_dates": [],
-          "is_proposal": true
-        },
-        {
-          "id": 3294,
-          "title": "Council to consider motorcycle parking and pay-parking exemption review",
-          "source_label": "Burnaby Council",
-          "key_dates": [],
-          "is_proposal": true
-        },
-        {
-          "id": 3293,
-          "title": "Council to consider: No fee exemption for childcare project at 6180 Buchanan Street",
-          "source_label": "Burnaby Council",
-          "key_dates": [],
-          "is_proposal": true
-        },
-        {
-          "id": 3292,
-          "title": "Council to consider request to fold part of North Howard Avenue into Capitol Hill Conservation Area",
-          "source_label": "Burnaby Council",
-          "key_dates": [],
-          "is_proposal": true
-        },
-        {
-          "id": 3291,
-          "title": "Council to review Boundary Road RV fire cleanup and parking enforcement concerns",
-          "source_label": "Burnaby Council",
-          "key_dates": [],
-          "is_proposal": true
-        },
-        {
-          "id": 3290,
-          "title": "Council to consider sewer capacity investigation on 4500 block Frances Street",
-          "source_label": "Burnaby Council",
-          "key_dates": [],
-          "is_proposal": true
-        },
-        {
-          "id": 3289,
-          "title": "Council to consider staff finding that no traffic calming is needed on Alderwood Crescent",
-          "source_label": "Burnaby Council",
-          "key_dates": [],
-          "is_proposal": true
-        },
-        {
-          "id": 3288,
-          "title": "Council to consider e-bike and e-scooter safety on Burnaby shared pathways",
-          "source_label": "Burnaby Council",
-          "key_dates": [],
-          "is_proposal": true
-        },
-        {
-          "id": 3287,
-          "title": "Council to review Burnaby Water Polo Club pool rental costs and booking options",
-          "source_label": "Burnaby Council",
-          "key_dates": [],
-          "is_proposal": true
-        },
-        {
-          "id": 3286,
-          "title": "Council to consider laneway home construction concerns in Burnaby's R1 district",
-          "source_label": "Burnaby Council",
-          "key_dates": [],
-          "is_proposal": true
-        }
-      ]
-    },
-    {
       "article_id": 437,
       "path": "2026/11/24/437_burnaby-council_city-council-meeting-november-24-2026.json",
       "article_url": "https://pub-burnaby.escribemeetings.com/Meeting.aspx?Id=d81d1203-747e-46b0-93a4-e5cec9a80501&lang=English",
@@ -559,16 +402,16 @@
       "source_website_icon": "https://burnaby.ca",
       "meeting_type": "regular-council",
       "article_published_at": "2026-11-24T07:00:00",
-      "created_at": "2026-11-19T19:10:08.361548",
+      "created_at": "2026-12-09T17:51:38.667361",
       "has_attachments": true,
       "has_pdf": true,
-      "has_html": false,
+      "has_html": true,
       "has_agenda": true,
-      "has_minutes": false,
+      "has_minutes": true,
       "agenda_brief_count": 28,
-      "minutes_brief_count": 0,
-      "industries": "Construction & Development, Finance & Insurance, Food Service, Grocery & Food Retail, Hotel & Accommodation, Landlord & Property Mgmt, Liquor, Professional Services, Retail, Technology, Transportation & Logistics",
-      "locations": "Burnaby",
+      "minutes_brief_count": 33,
+      "industries": "Construction & Development, Finance & Insurance, Food Service, Grocery & Food Retail, Hotel & Accommodation, Labour & Employment, Landlord & Property Mgmt, Liquor, Professional Services, Retail, Technology, Tenant, Transportation & Logistics",
+      "locations": "British Columbia, Burnaby, New Westminster",
       "briefs": [
         {
           "id": 3285,
@@ -884,6 +727,418 @@
             }
           ],
           "is_proposal": true
+        },
+        {
+          "id": 3539,
+          "title": "[INFO ONLY] Council received report on City staff retirements from July to September 2026",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3538,
+          "title": "Council approved Councillor Budhwani's nomination to E-Comm Board for 2026-2027",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3537,
+          "title": "Council advanced Burnaby For Our Kids proposal to detailed evaluation",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3536,
+          "title": "Burnaby Council voted to remove the James Cowan Theatre name",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3535,
+          "title": "Burnaby Council Directed Staff to Review R1 Small Scale Multi-Unit Housing Zoning",
+          "source_label": "Burnaby Council",
+          "key_dates": [
+            {
+              "label": "Burnaby staff report on R1 permit pause implications",
+              "date": "2026-12-08"
+            }
+          ],
+          "is_proposal": false
+        },
+        {
+          "id": 3534,
+          "title": "Burnaby Council received Sidley Street petition against six-storey rental rezoning",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3533,
+          "title": "Burnaby Council Adopted Five-Year Financial Plan Amendment Bylaw 14857",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3532,
+          "title": "Burnaby Council adopted Temporary Financing Bylaw 2027",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3531,
+          "title": "Burnaby Council adopted Highway Closure Bylaw No. 1, 2026",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3530,
+          "title": "Burnaby Council adopted Zoning Amendment Bylaw #14839 for 7211 Greenford Ave",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3529,
+          "title": "Council adopted Zoning Amendment Bylaw #14808 for REZ #24-23",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3528,
+          "title": "Burnaby Council Adopted Zoning Amendment Bylaw #14720 for 3789 Royal Oak Avenue",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3527,
+          "title": "Council adopted Zoning Amendment Bylaw #14354 for 7109 18th Avenue and 7358/60/76/78 18th Street",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3526,
+          "title": "Council Amended and Re-Adopted Two Rezoning Bylaws Under New Zoning Bylaw",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3525,
+          "title": "Council adopted Zoning Amendment Bylaw #14855 for 8315 Riverbend Court",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3524,
+          "title": "Burnaby Council gives three readings to updated fees and charges bylaw",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3523,
+          "title": "Burnaby Council passed first three readings of housing agreement bylaw for non-market rental project",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3522,
+          "title": "Council approved two-year EnerGov software renewal with Tyler Technologies",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3521,
+          "title": "Council approved $213,000 Callaway Golf contract renewal for resale products",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3520,
+          "title": "Council approved $498,738 SPCA contract renewal for Burnaby animal care and shelter",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3519,
+          "title": "Burnaby Council Approved $254,100 Contract Change for Central Valley Greenway Culvert Work",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3518,
+          "title": "Burnaby Council Approved $12,690 Contract Change for Griffiths Watermains Project",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3517,
+          "title": "Burnaby Council Approved $171,857 Contract Change for Holdom and Lougheed Intersection",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3516,
+          "title": "Council awarded $1.17M contract to Rollins Machinery for two refuse trucks",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3515,
+          "title": "Burnaby Council awarded $1.57M SAP S/4HANA contract to PricewaterhouseCoopers",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3514,
+          "title": "Burnaby Council awarded $4.29M roadworks contract to All Roads Construction",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3513,
+          "title": "Council awarded $1,036,650 fibre optic conduit contract to Crown Contracting",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3512,
+          "title": "Council approved 2027 meeting schedules and dissolved two committees",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3511,
+          "title": "Burnaby Council approved Acting Mayor appointments for December 2026 and all of 2027",
+          "source_label": "Burnaby Council",
+          "key_dates": [
+            {
+              "label": "Burnaby Acting Mayor appointment for December takes effect",
+              "date": "2026-12-01"
+            },
+            {
+              "label": "Burnaby 2027 Acting Mayor schedule begins with Keithley",
+              "date": "2027-01-01"
+            }
+          ],
+          "is_proposal": false
+        },
+        {
+          "id": 3510,
+          "title": "Burnaby Council approved up to $963,540 to renew City fleet insurance with Aon",
+          "source_label": "Burnaby Council",
+          "key_dates": [
+            {
+              "label": "Burnaby City fleet insurance renewal with Aon takes effect",
+              "date": "2027-01-01"
+            }
+          ],
+          "is_proposal": false
+        },
+        {
+          "id": 3509,
+          "title": "Council approved $500 grant for Tsleil-Waututh Nation Christmas Hamper and Toy Drive",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3508,
+          "title": "Council approved temporary permit for parking facility at 7749 Kingsway",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3507,
+          "title": "Burnaby Council Approved Fees and Charges Bylaw Amendments Effective January 1, 2027",
+          "source_label": "Burnaby Council",
+          "key_dates": [
+            {
+              "label": "Burnaby Fees and Charges Bylaw amendments take effect",
+              "date": "2027-01-01"
+            }
+          ],
+          "is_proposal": false
+        }
+      ]
+    },
+    {
+      "article_id": 438,
+      "path": "2026/11/24/438_burnaby-council_council-correspondence-and-public-notice-submissio.json",
+      "article_url": "https://pub-burnaby.escribemeetings.com/Meeting.aspx?Id=6cf77a30-c1d6-4a91-9269-7e99c9cfb1de&lang=English",
+      "article_title": "Council Correspondence and Public Notice Submissions — November 24, 2026",
+      "source": "burnaby_council",
+      "source_label": "Burnaby Council",
+      "government_level": "Municipal",
+      "source_website_icon": "https://burnaby.ca",
+      "meeting_type": "correspondence",
+      "article_published_at": "2026-11-24T07:00:00",
+      "created_at": "2026-11-19T19:36:50.253038",
+      "has_attachments": false,
+      "has_pdf": false,
+      "has_html": false,
+      "has_agenda": true,
+      "has_minutes": false,
+      "agenda_brief_count": 19,
+      "minutes_brief_count": 0,
+      "industries": "Agriculture, Construction & Development, Food Service, Landlord & Property Mgmt, Professional Services, Retail, Transportation & Logistics",
+      "locations": "British Columbia, Burnaby",
+      "briefs": [
+        {
+          "id": 3304,
+          "title": "Council to consider residential parking restrictions on Pandora Street",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3303,
+          "title": "Council to consider annual Diwali fireworks exemption request in Burnaby",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3302,
+          "title": "Council to consider resident letters on Bill 44 and SSMUH housing rules",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3301,
+          "title": "Council to consider correspondence on Hart House and increased housing density",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3300,
+          "title": "Council to consider signal changes at Kensington Avenue and Joe Sakic Way",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3299,
+          "title": "Council to consider Hastings Street signal timing and spillover traffic concerns",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3298,
+          "title": "Council to consider Pouce Coupe request to reinstate Rural Homeowners Benefit",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3297,
+          "title": "Council to consider referring North Burnaby driving and cycling safety concerns to Transportation Committee",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3296,
+          "title": "Council to consider referring Production Station parking issue to Transportation Committee",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3295,
+          "title": "Council to consider referring bug population decline to Environment Committee",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3294,
+          "title": "Council to consider motorcycle parking and pay-parking exemption review",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3293,
+          "title": "Council to consider: No fee exemption for childcare project at 6180 Buchanan Street",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3292,
+          "title": "Council to consider request to fold part of North Howard Avenue into Capitol Hill Conservation Area",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3291,
+          "title": "Council to review Boundary Road RV fire cleanup and parking enforcement concerns",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3290,
+          "title": "Council to consider sewer capacity investigation on 4500 block Frances Street",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3289,
+          "title": "Council to consider staff finding that no traffic calming is needed on Alderwood Crescent",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3288,
+          "title": "Council to consider e-bike and e-scooter safety on Burnaby shared pathways",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3287,
+          "title": "Council to review Burnaby Water Polo Club pool rental costs and booking options",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3286,
+          "title": "Council to consider laneway home construction concerns in Burnaby's R1 district",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": true
         }
       ]
     },
@@ -901,7 +1156,7 @@
       "created_at": "2026-12-09T16:56:59.584936",
       "has_attachments": true,
       "has_pdf": true,
-      "has_html": true,
+      "has_html": false,
       "has_agenda": true,
       "has_minutes": true,
       "agenda_brief_count": 2,
@@ -1889,7 +2144,7 @@
       "created_at": "2026-12-09T16:57:01.571120",
       "has_attachments": true,
       "has_pdf": true,
-      "has_html": true,
+      "has_html": false,
       "has_agenda": true,
       "has_minutes": true,
       "agenda_brief_count": 5,
