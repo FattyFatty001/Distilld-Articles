@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T22:46:39.293133+00:00",
+  "generated_at": "2026-12-09T16:57:17.569197+00:00",
   "count": 63,
   "articles": [
     {
@@ -16,7 +16,7 @@
       "created_at": "2026-12-03T22:46:26.658501",
       "has_attachments": false,
       "has_pdf": false,
-      "has_html": true,
+      "has_html": false,
       "has_agenda": true,
       "has_minutes": false,
       "agenda_brief_count": 22,
@@ -898,16 +898,16 @@
       "source_website_icon": "https://burnaby.ca",
       "meeting_type": "committee-whole",
       "article_published_at": "2026-11-23T07:00:00",
-      "created_at": "2026-11-20T00:06:16.327279",
+      "created_at": "2026-12-09T16:56:59.584936",
       "has_attachments": true,
       "has_pdf": true,
-      "has_html": false,
+      "has_html": true,
       "has_agenda": true,
-      "has_minutes": false,
+      "has_minutes": true,
       "agenda_brief_count": 2,
-      "minutes_brief_count": 0,
-      "industries": "Construction & Development, Food Service, Landlord & Property Mgmt, Professional Services, Retail",
-      "locations": "Burnaby",
+      "minutes_brief_count": 2,
+      "industries": "Construction & Development, Food Service, Landlord & Property Mgmt, Professional Services, Retail, Tenant",
+      "locations": "British Columbia, Burnaby",
       "briefs": [
         {
           "id": 3306,
@@ -922,6 +922,37 @@
           "source_label": "Burnaby Council",
           "key_dates": [],
           "is_proposal": true
+        },
+        {
+          "id": 3505,
+          "title": "[INFO ONLY] Council agenda noted closed-door session on land purchase and city service talks",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3500,
+          "title": "Burnaby Council Approved 2027 Utility Rates: Water Up 0.5%, Sewer Up 3.5%",
+          "source_label": "Burnaby Council",
+          "key_dates": [
+            {
+              "label": "Burnaby 2027 water and sewer rate increases take effect",
+              "date": "2027-01-01"
+            },
+            {
+              "label": "Burnaby Sewer Parcel Tax eliminated, sewer billed with utilities",
+              "date": "2027-01-01"
+            },
+            {
+              "label": "Burnaby 2027 utility notices issued to property owners",
+              "date": "2027-01-31"
+            },
+            {
+              "label": "Burnaby 2027 utility bill payment deadline",
+              "date": "2027-03-15"
+            }
+          ],
+          "is_proposal": false
         }
       ]
     },
@@ -1855,14 +1886,14 @@
       "source_website_icon": "https://burnaby.ca",
       "meeting_type": "executive",
       "article_published_at": "2026-10-06T07:00:00",
-      "created_at": "2026-10-02T19:01:59.144844",
+      "created_at": "2026-12-09T16:57:01.571120",
       "has_attachments": true,
       "has_pdf": true,
-      "has_html": false,
+      "has_html": true,
       "has_agenda": true,
-      "has_minutes": false,
+      "has_minutes": true,
       "agenda_brief_count": 5,
-      "minutes_brief_count": 0,
+      "minutes_brief_count": 5,
       "industries": "Construction & Development, Food Service, Hotel & Accommodation, Landlord & Property Mgmt, Professional Services, Retail",
       "locations": "British Columbia, Burnaby",
       "briefs": [
@@ -1923,6 +1954,108 @@
             }
           ],
           "is_proposal": true
+        },
+        {
+          "id": 3506,
+          "title": "[INFO ONLY] Burnaby Council to Meet Privately on Land and Award Matters",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": false
+        },
+        {
+          "id": 3504,
+          "title": "Council voted to accept late Sport Hosting Grant application for 2026 Pat Quinn Classic",
+          "source_label": "Burnaby Council",
+          "key_dates": [
+            {
+              "label": "2026 Pat Quinn Classic Tournament begins in Burnaby",
+              "date": "2026-12-27"
+            },
+            {
+              "label": "2026 Pat Quinn Classic Tournament ends in Burnaby",
+              "date": "2026-12-31"
+            }
+          ],
+          "is_proposal": false
+        },
+        {
+          "id": 3503,
+          "title": "Burnaby Council Approved Fall 2026 Community Grants for 24 Groups",
+          "source_label": "Burnaby Council",
+          "key_dates": [
+            {
+              "label": "Burnaby Lake Run funded by grant takes place",
+              "date": "2026-08-23"
+            },
+            {
+              "label": "Canoe Kayak Canada Spring National Championships begin",
+              "date": "2026-08-25"
+            },
+            {
+              "label": "Brave Lunch Program grant period begins",
+              "date": "2026-09-18"
+            },
+            {
+              "label": "Police Judo Development Program grant period begins",
+              "date": "2026-09-01"
+            },
+            {
+              "label": "Remembrance Day ceremonies funded by facility grants",
+              "date": "2026-11-11"
+            },
+            {
+              "label": "Dementia Co-Creation Academy grant period begins",
+              "date": "2026-11-01"
+            },
+            {
+              "label": "Nobody's Perfect Parenting Program grant period begins",
+              "date": "2027-02-01"
+            },
+            {
+              "label": "Senior Community Inclusion Initiative grant period begins",
+              "date": "2027-03-01"
+            },
+            {
+              "label": "Table: The Gala 2027 funded event takes place",
+              "date": "2027-03-06"
+            },
+            {
+              "label": "Burnaby Potter's Guild 50th Anniversary Celebration",
+              "date": "2027-05-01"
+            },
+            {
+              "label": "2027 Hike for Hospice funded event takes place",
+              "date": "2027-05-02"
+            },
+            {
+              "label": "Little Tikes Program grant period begins",
+              "date": "2027-04-01"
+            }
+          ],
+          "is_proposal": false
+        },
+        {
+          "id": 3502,
+          "title": "Council authorized a new 3-year funding agreement with Burnaby Neighbourhood House Society",
+          "source_label": "Burnaby Council",
+          "key_dates": [
+            {
+              "label": "Burnaby Neighbourhood House Society contribution agreement starts",
+              "date": "2027-01-01"
+            },
+            {
+              "label": "Burnaby Neighbourhood House Society contribution agreement ends",
+              "date": "2029-12-31"
+            }
+          ],
+          "is_proposal": false
+        },
+        {
+          "id": 3501,
+          "title": "Burnaby Council approved updated Public Safety Committee terms of reference",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": false
         }
       ]
     },
