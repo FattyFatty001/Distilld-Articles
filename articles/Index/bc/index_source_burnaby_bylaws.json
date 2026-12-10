@@ -1,7 +1,38 @@
 {
-  "generated_at": "2026-11-26T09:34:06.165853+00:00",
-  "count": 41,
+  "generated_at": "2026-12-10T09:36:21.997229+00:00",
+  "count": 42,
   "articles": [
+    {
+      "article_id": 458,
+      "path": "2026/12/08/458_burnaby-bylaws_bylaw-14859-housing-agreement-non-market-rental-de.json",
+      "article_url": "https://bylaws.burnaby.ca/en/permalink/bylaw26197",
+      "article_title": "Bylaw 14859 — Housing Agreement (Non-Market Rental Development REZ 22-23) Bylaw 2026",
+      "source": "burnaby_bylaws",
+      "source_label": "Burnaby Bylaws",
+      "government_level": "Municipal",
+      "source_website_icon": "https://bylaws.burnaby.ca",
+      "meeting_type": null,
+      "article_published_at": "2026-12-08T07:00:00",
+      "created_at": "2026-12-10T09:36:10.040042",
+      "has_attachments": true,
+      "has_pdf": true,
+      "has_html": true,
+      "has_agenda": false,
+      "has_minutes": true,
+      "agenda_brief_count": 0,
+      "minutes_brief_count": 1,
+      "industries": "Construction & Development, Landlord & Property Mgmt",
+      "locations": "British Columbia, Burnaby",
+      "briefs": [
+        {
+          "id": 3540,
+          "title": "Burnaby signs housing agreement with Dixon Transition Society for 15 non-market rental units",
+          "source_label": "Burnaby Bylaws",
+          "key_dates": [],
+          "is_proposal": false
+        }
+      ]
+    },
     {
       "article_id": 447,
       "path": "2026/11/24/447_burnaby-bylaws_bylaw-14853-highway-closure-bylaw-no-1-2026.json",
@@ -16,7 +47,7 @@
       "created_at": "2026-11-26T09:33:56.161209",
       "has_attachments": true,
       "has_pdf": true,
-      "has_html": true,
+      "has_html": false,
       "has_agenda": false,
       "has_minutes": true,
       "agenda_brief_count": 0,
