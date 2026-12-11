@@ -1,7 +1,141 @@
 {
-  "generated_at": "2026-11-20T18:14:24.390826+00:00",
-  "count": 134,
+  "generated_at": "2026-12-11T17:19:40.452923+00:00",
+  "count": 138,
   "articles": [
+    {
+      "article_id": 462,
+      "path": "2026/11/27/462_bc-gazette-part-ii_bc-reg-1692026-general-manager.json",
+      "article_url": "https://www.bclaws.gov.bc.ca/civix/document/id/bcgaz2/bcgaz2/v69n19_169-2026",
+      "article_title": "B.C. Reg. 169/2026 – General Manager",
+      "source": "bc_gazette_part2",
+      "source_label": "BC Gazette Part II",
+      "government_level": "Provincial",
+      "source_website_icon": "https://www.bclaws.gov.bc.ca",
+      "meeting_type": null,
+      "article_published_at": "2026-11-27T07:00:00",
+      "created_at": "2026-12-11T17:19:20.831961",
+      "has_attachments": false,
+      "has_pdf": false,
+      "has_html": true,
+      "has_agenda": false,
+      "has_minutes": true,
+      "agenda_brief_count": 0,
+      "minutes_brief_count": 1,
+      "industries": "Liquor, Retail",
+      "locations": "British Columbia",
+      "briefs": [
+        {
+          "id": 3544,
+          "title": "BC loosens lottery ad rules and adds new disclosure requirements for inducement offers",
+          "source_label": "BC Gazette Part II",
+          "key_dates": [],
+          "is_proposal": false
+        }
+      ]
+    },
+    {
+      "article_id": 461,
+      "path": "2026/11/27/461_bc-gazette-part-ii_bc-reg-1682026-m3862026.json",
+      "article_url": "https://www.bclaws.gov.bc.ca/civix/document/id/bcgaz2/bcgaz2/v69n19_168-2026",
+      "article_title": "B.C. Reg. 168/2026 – M386/2026",
+      "source": "bc_gazette_part2",
+      "source_label": "BC Gazette Part II",
+      "government_level": "Provincial",
+      "source_website_icon": "https://www.bclaws.gov.bc.ca",
+      "meeting_type": null,
+      "article_published_at": "2026-11-27T07:00:00",
+      "created_at": "2026-12-11T17:19:18.475549",
+      "has_attachments": false,
+      "has_pdf": false,
+      "has_html": true,
+      "has_agenda": false,
+      "has_minutes": true,
+      "agenda_brief_count": 0,
+      "minutes_brief_count": 1,
+      "industries": "Construction & Development, Natural Resources",
+      "locations": "British Columbia",
+      "briefs": [
+        {
+          "id": 3543,
+          "title": "BC Hydro gets exemption for Dawson Creek–Bear Mountain 230 kV transmission upgrades",
+          "source_label": "BC Gazette Part II",
+          "key_dates": [
+            {
+              "label": "BC Hydro Dawson Creek–Bear Mountain exemption in-service cutoff",
+              "date": "2036-03-31"
+            }
+          ],
+          "is_proposal": false
+        }
+      ]
+    },
+    {
+      "article_id": 460,
+      "path": "2026/11/25/460_bc-gazette-part-ii_bc-reg-1672026-workers-compensation-board.json",
+      "article_url": "https://www.bclaws.gov.bc.ca/civix/document/id/bcgaz2/bcgaz2/v69n19_167-2026",
+      "article_title": "B.C. Reg. 167/2026 – Workers' Compensation Board",
+      "source": "bc_gazette_part2",
+      "source_label": "BC Gazette Part II",
+      "government_level": "Provincial",
+      "source_website_icon": "https://www.bclaws.gov.bc.ca",
+      "meeting_type": null,
+      "article_published_at": "2026-11-25T07:00:00",
+      "created_at": "2026-12-11T17:19:16.244493",
+      "has_attachments": false,
+      "has_pdf": false,
+      "has_html": true,
+      "has_agenda": false,
+      "has_minutes": true,
+      "agenda_brief_count": 0,
+      "minutes_brief_count": 1,
+      "industries": "Construction & Development, Labour & Employment, Retail",
+      "locations": "British Columbia",
+      "briefs": [
+        {
+          "id": 3542,
+          "title": "WorkSafeBC Raises Dollar Amounts in Workers Compensation Act on January 1, 2027",
+          "source_label": "BC Gazette Part II",
+          "key_dates": [
+            {
+              "label": "WorkSafeBC adjusted dollar amounts take effect",
+              "date": "2027-01-01"
+            }
+          ],
+          "is_proposal": false
+        }
+      ]
+    },
+    {
+      "article_id": 459,
+      "path": "2026/11/20/459_bc-gazette-part-ii_bc-reg-1662026-oic-4252026.json",
+      "article_url": "https://www.bclaws.gov.bc.ca/civix/document/id/bcgaz2/bcgaz2/v69n19_166-2026",
+      "article_title": "B.C. Reg. 166/2026 – OIC 425/2026",
+      "source": "bc_gazette_part2",
+      "source_label": "BC Gazette Part II",
+      "government_level": "Provincial",
+      "source_website_icon": "https://www.bclaws.gov.bc.ca",
+      "meeting_type": null,
+      "article_published_at": "2026-11-20T07:00:00",
+      "created_at": "2026-12-11T17:19:13.776778",
+      "has_attachments": false,
+      "has_pdf": false,
+      "has_html": true,
+      "has_agenda": false,
+      "has_minutes": true,
+      "agenda_brief_count": 0,
+      "minutes_brief_count": 1,
+      "industries": "Construction & Development, Natural Resources, Professional Services",
+      "locations": "British Columbia",
+      "briefs": [
+        {
+          "id": 3541,
+          "title": "BC shuffles cabinet committees that decide which records stay secret under FOIPPA",
+          "source_label": "BC Gazette Part II",
+          "key_dates": [],
+          "is_proposal": false
+        }
+      ]
+    },
     {
       "article_id": 441,
       "path": "2026/10/15/441_bc-gazette-part-ii_bc-reg-1652026-m3742026.json",
@@ -16,7 +150,7 @@
       "created_at": "2026-11-20T18:13:44.710967",
       "has_attachments": false,
       "has_pdf": false,
-      "has_html": true,
+      "has_html": false,
       "has_agenda": false,
       "has_minutes": true,
       "agenda_brief_count": 0,
@@ -60,7 +194,7 @@
       "created_at": "2026-11-20T18:13:41.743445",
       "has_attachments": false,
       "has_pdf": false,
-      "has_html": true,
+      "has_html": false,
       "has_agenda": false,
       "has_minutes": true,
       "agenda_brief_count": 0,
