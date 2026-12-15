@@ -1,7 +1,530 @@
 {
-  "generated_at": "2026-12-07T20:06:35.940889+00:00",
-  "count": 16,
+  "generated_at": "2026-12-15T00:38:24.939599+00:00",
+  "count": 17,
   "articles": [
+    {
+      "article_id": 464,
+      "path": "2026/12/15/464_vancouver-council_regular-council-december-15-2026.json",
+      "article_url": "https://council.vancouver.ca/20261215/regu20261215ag.htm",
+      "article_title": "Regular Council — December 15, 2026",
+      "source": "vancouver_council",
+      "source_label": "Vancouver Council",
+      "government_level": "Municipal",
+      "source_website_icon": "https://vancouver.ca",
+      "meeting_type": "regular-council",
+      "article_published_at": "2026-12-15T07:00:00",
+      "created_at": "2026-12-15T00:38:13.291127",
+      "has_attachments": true,
+      "has_pdf": true,
+      "has_html": true,
+      "has_agenda": true,
+      "has_minutes": false,
+      "agenda_brief_count": 61,
+      "minutes_brief_count": 0,
+      "industries": "Construction & Development, Food Service, Grocery & Food Retail, Hotel & Accommodation, Landlord & Property Mgmt, Professional Services, Retail, Tenant, Transportation & Logistics",
+      "locations": "Vancouver",
+      "briefs": [
+        {
+          "id": 3605,
+          "title": "Council to consider repealing CD-1 zoning bylaw for 2406-2484 Renfrew Street",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3604,
+          "title": "Council to consider rezoning Renfrew Street and East Broadway to CD-1",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3603,
+          "title": "Council to consider rezoning 5526–5592 Granville St and 1498 W 39th Ave to RR-3B",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3602,
+          "title": "Council to consider noise bylaw amendment for 320-360 West 2nd Avenue",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3601,
+          "title": "Council to consider sign bylaw amendment for 320-360 West 2nd Avenue",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3600,
+          "title": "Council to consider repealing housing agreement bylaw for 2111 Main Street",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3599,
+          "title": "Council to consider housing agreement bylaw for 2274 York Avenue",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3598,
+          "title": "Council to consider housing agreement bylaw for 3295–3333 Commercial Drive",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3597,
+          "title": "Proposed: Vancouver housing agreement bylaw for 2096 West Broadway and Arbutus Street",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3596,
+          "title": "Proposed: Vancouver to update zoning and development fees for 2027",
+          "source_label": "Vancouver Council",
+          "key_dates": [
+            {
+              "label": "Vancouver 2027 zoning and development fee bylaw takes effect",
+              "date": "2027-01-01"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3595,
+          "title": "Proposed: Vancouver to update subdivision bylaw fees for 2027",
+          "source_label": "Vancouver Council",
+          "key_dates": [
+            {
+              "label": "Vancouver 2027 subdivision bylaw fees take effect",
+              "date": "2027-01-01"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3594,
+          "title": "Proposed: Vancouver to raise Green Demolition By-law fees for 2027",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3593,
+          "title": "Proposed: Vancouver to vote on 2027 sign permit fee increases",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3592,
+          "title": "Proposed: Vancouver to set 2027 secondary suite inspection fees",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3591,
+          "title": "Proposed: Vancouver to update 2027 tree protection bylaw fees",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3590,
+          "title": "Proposed: Vancouver to vote on 2027 Noise Control By-law fee changes",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3589,
+          "title": "Council to consider 2027 fee increases under Vancouver's Miscellaneous Fees By-law",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3588,
+          "title": "Proposed: Vancouver to update 2027 gas fitting permit fees",
+          "source_label": "Vancouver Council",
+          "key_dates": [
+            {
+              "label": "Vancouver 2027 gas fitting bylaw fee changes take effect",
+              "date": "2027-01-01"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3587,
+          "title": "Proposed: Vancouver to update 2027 electrical permit fees",
+          "source_label": "Vancouver Council",
+          "key_dates": [
+            {
+              "label": "Vancouver 2027 electrical bylaw fees take effect",
+              "date": "2027-01-01"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3586,
+          "title": "Proposed: Vancouver to update 2027 building permit fees and rules",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3585,
+          "title": "Council to consider changing annual interest rate on Vancouver latecomer charges",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3584,
+          "title": "Proposed: Vancouver to raise ticket offence fines in 2027",
+          "source_label": "Vancouver Council",
+          "key_dates": [
+            {
+              "label": "Vancouver 2027 ticket offence fee increase takes effect",
+              "date": "2027-01-01"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3583,
+          "title": "Proposed: Vancouver to update how traffic and parking tickets are enforced",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3582,
+          "title": "Proposed: Vancouver crossing bylaw fee increases for 2027 up for approval",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3581,
+          "title": "Proposed: Vancouver to vote on 2027 Street Utilities By-law fee increases and bioretention rules",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3580,
+          "title": "Proposed: Vancouver to vote on 2027 street publication distribution fee increases",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3579,
+          "title": "Proposed: Vancouver street vending bylaw changes for 2027 fees and commercial markets",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3578,
+          "title": "Proposed: Vancouver to raise 2027 encroachment permit fees, exempt transit",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3577,
+          "title": "Proposed: Vancouver to raise Granville Mall fees for 2027",
+          "source_label": "Vancouver Council",
+          "key_dates": [
+            {
+              "label": "Granville Mall By-law 2027 fee increases take effect",
+              "date": "2027-01-01"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3576,
+          "title": "Proposed: Vancouver to set 2027 parking meter rates and bylaw changes",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3575,
+          "title": "Proposed: Vancouver street and traffic fee increases for 2027",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3574,
+          "title": "Proposed: Vancouver sewer and watercourse fee increases for 2027",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3573,
+          "title": "Proposed: Vancouver to raise 2027 drinking water permit fees",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3572,
+          "title": "Proposed: Vancouver water works bylaw amendments for 2027 fee increases",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3571,
+          "title": "Proposed: Vancouver to raise impounding charges under amended bylaw",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3570,
+          "title": "Proposed: Vancouver to vote on miscellaneous Street and Traffic By-law amendments",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3569,
+          "title": "Proposed: Vancouver to raise solid waste fees in 2027",
+          "source_label": "Vancouver Council",
+          "key_dates": [
+            {
+              "label": "Vancouver solid waste fee increases take effect",
+              "date": "2027-01-01"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3568,
+          "title": "Council to consider 2027 fee changes to Vancouver's Energy Utility System By-law",
+          "source_label": "Vancouver Council",
+          "key_dates": [
+            {
+              "label": "Vancouver Energy Utility System By-law 2027 fees take effect",
+              "date": "2027-01-01"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3567,
+          "title": "Council to consider bylaw changes to Vancouver's meeting rules",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3566,
+          "title": "Proposed: Vancouver bylaw on 2027 tax relief from development potential",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3565,
+          "title": "Council to consider rezoning bylaw for Vanness and Clive Avenues",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3564,
+          "title": "Council to consider rezoning bylaw amendment for 8080 Yukon Street",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3563,
+          "title": "Council to consider rezoning bylaw for 1125 West 10th Avenue",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3562,
+          "title": "Council to consider rezoning bylaw for 648-680 East Broadway and 2505 Fraser Street",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3561,
+          "title": "Council to consider rezoning bylaw for Prior Street, Malkin Avenue and Station Street",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3560,
+          "title": "Council to consider rezoning bylaw for Kerr Street and SE Marine Drive",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3559,
+          "title": "Council to consider bylaw amending CD-1 (285) for Jewish Community Centre site",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3558,
+          "title": "Council to consider rezoning bylaw for 320-360 West 2nd Avenue",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3557,
+          "title": "Council to consider rezoning 466-476 West 27th Avenue to CD-1",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3556,
+          "title": "Council to consider rezoning 2260-2266 West 2nd Avenue to CD-1",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3555,
+          "title": "Council to consider CD-1 amendments for 26 Southwest Marine Drive",
+          "source_label": "Vancouver Council",
+          "key_dates": [
+            {
+              "label": "Vancouver Council meeting on 26 Southwest Marine Drive CD-1 amendments",
+              "date": "2026-12-15"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3554,
+          "title": "Council to consider administrative amendments to Vancouver's Procedure By-law No. 12577",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3553,
+          "title": "Council to consider 2027 property tax mitigation programs",
+          "source_label": "Vancouver Council",
+          "key_dates": [
+            {
+              "label": "Vancouver Council meeting on 2027 tax mitigation programs",
+              "date": "2026-12-15"
+            },
+            {
+              "label": "Deadline for City to notify BC Assessment of averaging intent",
+              "date": "2027-01-01"
+            },
+            {
+              "label": "Staff report back on 2027 averaging and DPRP projected impacts",
+              "date": "2027-03-31"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3552,
+          "title": "Council to consider Vancouver Civic Theatres rental rates for 2027-2028",
+          "source_label": "Vancouver Council",
+          "key_dates": [
+            {
+              "label": "Vancouver Civic Theatres 2027-2028 rental rates take effect",
+              "date": "2027-09-01"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3551,
+          "title": "Council to consider Vancouver's proposed 2027 operating and capital budget",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3550,
+          "title": "Proposed: Vancouver 2027 fee hikes for rezoning, development and building permits",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3549,
+          "title": "Council to consider 2027 False Creek energy utility customer rates",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3548,
+          "title": "Council to consider 2027 solid waste rate changes under Solid Waste By-law",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3547,
+          "title": "Council to consider 2027 sewer rate review under Sewer and Watercourse By-law",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3546,
+          "title": "Council to consider 2027 Water Rates review under Water Works By-law",
+          "source_label": "Vancouver Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3545,
+          "title": "Council to consider 2027 Engineering Fees report",
+          "source_label": "Vancouver Council",
+          "key_dates": [
+            {
+              "label": "Vancouver 2027 Engineering fee increases take effect",
+              "date": "2027-01-01"
+            },
+            {
+              "label": "Vancouver electric vehicle charging fee changes take effect",
+              "date": "2027-05-01"
+            }
+          ],
+          "is_proposal": true
+        }
+      ]
+    },
     {
       "article_id": 448,
       "path": "2026/12/01/448_vancouver-council_regular-council-december-01-2026.json",
@@ -16,7 +539,7 @@
       "created_at": "2026-12-07T20:06:24.975284",
       "has_attachments": true,
       "has_pdf": true,
-      "has_html": true,
+      "has_html": false,
       "has_agenda": true,
       "has_minutes": true,
       "agenda_brief_count": 22,
