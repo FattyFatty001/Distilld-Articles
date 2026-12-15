@@ -1,7 +1,249 @@
 {
-  "generated_at": "2026-12-01T07:24:50.828954+00:00",
-  "count": 22,
+  "generated_at": "2026-12-15T07:23:13.847990+00:00",
+  "count": 23,
   "articles": [
+    {
+      "article_id": 465,
+      "path": "2026/12/15/465_richmond-council_city-council.json",
+      "article_url": "https://pub-richmond.escribemeetings.com/Meeting.aspx?Id=19774a5d-5ff3-456d-866e-eb0dea11e4db&lang=English",
+      "article_title": "City Council",
+      "source": "richmond_council",
+      "source_label": "Richmond Council",
+      "government_level": "Municipal",
+      "source_website_icon": "https://www.richmond.ca",
+      "meeting_type": null,
+      "article_published_at": "2026-12-15T07:00:00",
+      "created_at": "2026-12-15T07:23:01.887033",
+      "has_attachments": true,
+      "has_pdf": true,
+      "has_html": true,
+      "has_agenda": true,
+      "has_minutes": false,
+      "agenda_brief_count": 18,
+      "minutes_brief_count": 0,
+      "industries": "Cannabis, Construction & Development, Food Service, Hotel & Accommodation, Landlord & Property Mgmt, Natural Resources, Professional Services, Retail, Transportation & Logistics",
+      "locations": "Richmond",
+      "briefs": [
+        {
+          "id": 3623,
+          "title": "Council to consider next step in wastewater/stormwater operator contract",
+          "source_label": "Richmond Council",
+          "key_dates": [
+            {
+              "label": "Richmond council meeting to select wastewater/stormwater operator finalist",
+              "date": "2027-01-05"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3622,
+          "title": "Council to consider accepting 2025 curb ramp and sidewalk project as complete",
+          "source_label": "Richmond Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3621,
+          "title": "Council to vote on $4.3M Carlson Crosstown Phase II construction contract",
+          "source_label": "Richmond Council",
+          "key_dates": [
+            {
+              "label": "Richmond Council vote on Carlson Crosstown Phase II contract award",
+              "date": "2026-12-15"
+            },
+            {
+              "label": "Carlson Crosstown Phase II construction expected to begin",
+              "date": "2027-03-01"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3620,
+          "title": "Council to consider $1.61M Harbour Way and Wright Avenue safety contract",
+          "source_label": "Richmond Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3619,
+          "title": "Council to consider approving $35,803.78 FuelMaster fuel management system purchase",
+          "source_label": "Richmond Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3618,
+          "title": "Up for approval: Purchase of 2026 Ford Police Interceptor with state cannabis grant funds",
+          "source_label": "Richmond Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3617,
+          "title": "Council to consider accepting $3.36M federal grant for railroad crossing study",
+          "source_label": "Richmond Council",
+          "key_dates": [
+            {
+              "label": "Richmond council vote on FRA crossing study grant",
+              "date": "2026-12-15"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3616,
+          "title": "Council to consider approving six police background investigation contracts",
+          "source_label": "Richmond Council",
+          "key_dates": [
+            {
+              "label": "Richmond police background investigation contracts start date",
+              "date": "2027-01-01"
+            },
+            {
+              "label": "Richmond police background investigation contracts end date",
+              "date": "2029-12-31"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3615,
+          "title": "Council to consider $16,902 temporary housing for three police recruits",
+          "source_label": "Richmond Council",
+          "key_dates": [
+            {
+              "label": "Richmond police recruit temporary housing period begins",
+              "date": "2027-01-03"
+            },
+            {
+              "label": "Richmond police recruit temporary housing period ends",
+              "date": "2027-04-07"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3614,
+          "title": "Council to consider appointing Guadalupe Enllana to Richmond Children and Youth Board",
+          "source_label": "Richmond Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3613,
+          "title": "Council to consider $2.2M Richmond Promise scholarship contract",
+          "source_label": "Richmond Council",
+          "key_dates": [
+            {
+              "label": "Richmond Promise scholarship contract term begins",
+              "date": "2026-12-15"
+            },
+            {
+              "label": "Richmond Promise scholarship contract term ends",
+              "date": "2028-12-31"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3612,
+          "title": "Council to receive October 2026 city finance reports",
+          "source_label": "Richmond Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3611,
+          "title": "Council to consider 2027 solid waste rate increase tied to inflation",
+          "source_label": "Richmond Council",
+          "key_dates": [
+            {
+              "label": "Richmond Council vote on 2027 solid waste rate resolution",
+              "date": "2026-12-15"
+            },
+            {
+              "label": "2027 Richmond solid waste rate increase takes effect",
+              "date": "2027-01-01"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3610,
+          "title": "Council to consider authorizing CalRecycle grant applications for FY2026–2031",
+          "source_label": "Richmond Council",
+          "key_dates": [
+            {
+              "label": "Richmond City Council vote on CalRecycle grant authorization",
+              "date": "2026-12-15"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3609,
+          "title": "Council to vote on ratifying Richmond local emergency for El Niño flooding",
+          "source_label": "Richmond Council",
+          "key_dates": [
+            {
+              "label": "Richmond Council vote to ratify El Niño local emergency",
+              "date": "2026-12-15"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3608,
+          "title": "Richmond Council to consider updating Conflict of Interest Code positions",
+          "source_label": "Richmond Council",
+          "key_dates": [
+            {
+              "label": "Richmond Conflict of Interest Code amendment council vote",
+              "date": "2026-12-15"
+            },
+            {
+              "label": "Annual Form 700 filing deadline for designated employees",
+              "date": "2027-04-01"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3607,
+          "title": "Council to consider certifying November 3, 2026 election results",
+          "source_label": "Richmond Council",
+          "key_dates": [
+            {
+              "label": "Richmond Council meeting to certify November 3, 2026 election results",
+              "date": "2026-12-15"
+            },
+            {
+              "label": "Newly elected Richmond mayor sworn in",
+              "date": "2027-01-12"
+            }
+          ],
+          "is_proposal": true
+        },
+        {
+          "id": 3606,
+          "title": "Council to consider approving FY2027-28 ROPS and administrative budget",
+          "source_label": "Richmond Council",
+          "key_dates": [
+            {
+              "label": "FY2027-28 ROPS and administrative budget period begins",
+              "date": "2027-07-01"
+            },
+            {
+              "label": "FY2027-28 ROPS and administrative budget period ends",
+              "date": "2028-06-30"
+            }
+          ],
+          "is_proposal": true
+        }
+      ]
+    },
     {
       "article_id": 449,
       "path": "2026/12/01/449_richmond-council_city-council.json",
@@ -16,7 +258,7 @@
       "created_at": "2026-12-01T07:24:39.277667",
       "has_attachments": true,
       "has_pdf": true,
-      "has_html": true,
+      "has_html": false,
       "has_agenda": true,
       "has_minutes": false,
       "agenda_brief_count": 30,
