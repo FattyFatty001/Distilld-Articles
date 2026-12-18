@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T20:28:58.494202+00:00",
-  "count": 64,
+  "generated_at": "2026-12-18T21:23:50.016348+00:00",
+  "count": 65,
   "articles": [
     {
       "article_id": 466,
@@ -16,7 +16,7 @@
       "created_at": "2026-12-18T20:28:46.883219",
       "has_attachments": false,
       "has_pdf": false,
-      "has_html": true,
+      "has_html": false,
       "has_agenda": true,
       "has_minutes": false,
       "agenda_brief_count": 4,
@@ -48,6 +48,51 @@
         {
           "id": 3624,
           "title": "Council to consider expanding Metro West inter-municipal business licence",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": true
+        }
+      ]
+    },
+    {
+      "article_id": 467,
+      "path": "2026/12/17/467_burnaby-council_special-council-meeting-december-17-2026.json",
+      "article_url": "https://pub-burnaby.escribemeetings.com/Meeting.aspx?Id=9d1e1156-b939-464b-9063-8a2fe6abaa61&lang=English",
+      "article_title": "Special Council Meeting — December 17, 2026",
+      "source": "burnaby_council",
+      "source_label": "Burnaby Council",
+      "government_level": "Municipal",
+      "source_website_icon": "https://burnaby.ca",
+      "meeting_type": "special-council",
+      "article_published_at": "2026-12-17T07:00:00",
+      "created_at": "2026-12-18T21:23:39.334076",
+      "has_attachments": false,
+      "has_pdf": false,
+      "has_html": true,
+      "has_agenda": true,
+      "has_minutes": false,
+      "agenda_brief_count": 3,
+      "minutes_brief_count": 0,
+      "industries": "Construction & Development, Food Service, Landlord & Property Mgmt",
+      "locations": "Burnaby",
+      "briefs": [
+        {
+          "id": 3630,
+          "title": "Burnaby Council to consider final adoption of waterworks utility rate fee amendment",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3629,
+          "title": "Council to consider repealing Burnaby Sewer Parcel Tax Bylaw 1994",
+          "source_label": "Burnaby Council",
+          "key_dates": [],
+          "is_proposal": true
+        },
+        {
+          "id": 3628,
+          "title": "Burnaby Council to consider final adoption of sewer charge bylaw amendment",
           "source_label": "Burnaby Council",
           "key_dates": [],
           "is_proposal": true
